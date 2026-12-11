@@ -1,0 +1,1 @@
+'use client';import {Suspense} from 'react';import {useSearchParams} from 'next/navigation';import ServosAdmin from '@/components/ServosAdmin';function Content(){const q=useSearchParams();return <ServosAdmin demo={q.get('demo')==='1'}/>}export default function Page(){return <Suspense><Content/></Suspense>}

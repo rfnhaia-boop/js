@@ -1,0 +1,1 @@
+'use client';import {Suspense} from 'react';import {useSearchParams} from 'next/navigation';import ServosInvitation from '@/components/ServosInvitation';function Content(){const q=useSearchParams();return <ServosInvitation token={q.get('codigo')||''} isDemo={q.get('demo')==='1'}/>}export default function Page(){return <Suspense><Content/></Suspense>}

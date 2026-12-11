@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import './globals.css';import {StoreProvider} from '@/components/Store';import {Header,Footer} from '@/components/Shell';
+export const metadata:Metadata={title:{default:'Jovens Sarados — Uma fé que se vive',template:'%s | Jovens Sarados'},description:'Jovens Sarados de Várzea Paulista. Encontre sua comunidade e explore jornadas de oração, acolhimento e fé.'};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="pt-BR" data-scroll-behavior="smooth"><body><a className="skip-link" href="#conteudo">Pular para o conteúdo</a><StoreProvider><Header/>{children}<Footer/></StoreProvider></body></html>}

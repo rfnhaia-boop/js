@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <main id="conteudo" className="section-wrap not-found"><h1>Vamos encontrar<br/>outro caminho.</h1><p>Essa página não está disponível.</p><Link href="/" className="button primary">Voltar ao início</Link></main>}
